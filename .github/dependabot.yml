@@ -1,0 +1,16 @@
+# Dependabot version updates: keeps npm dependencies current with one weekly PR.
+# Security fixes arrive separately, as soon as a vulnerability is published.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 5
+    groups:
+      # Minor and patch bumps land together, so routine updates are one PR, not many.
+      minor-and-patch:
+        update-types: [minor, patch]
+    commit-message:
+      prefix: deps
