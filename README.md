@@ -6,6 +6,10 @@ and they can put it back) and **rip the paper off with their finger**. Inside is
 you uploaded: photos shown big, PDFs and tickets with a big Download button, video, audio,
 anything.
 
+<p align="center">
+  <img src="docs/rip.gif" width="300" alt="Picking up a present, reading its tag, ripping the paper off with a finger, and the confetti reveal of what was inside">
+</p>
+
 Built for families who can't be in the same room on Christmas morning, and for gifts that
 are really a file: e-gift cards, tickets, memberships, a drawing, a photo of the thing in
 the mail.
